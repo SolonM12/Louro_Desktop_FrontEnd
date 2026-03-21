@@ -1,0 +1,109 @@
+/* ===== Reset CSS moderno ===== */
+
+:root {
+  --cor-primaria: #003366;   /* Azul Profundo */
+  --cor-secundaria: #2A3F54; /* Azul Técnico */
+  --cor-acento:#007ccc;     /* Azul Claro */
+  --cor-sucesso: #87B37A;    /* Verde Industrial */
+  --cor-alerta: #E67E22;     /* Laranja Alerta */
+  --cor-fundo: #c0c0c0;      /* Cinza Neutro */
+  --cor-texto: #000000;      /* Preto */
+  --cor-branco: #FFFFFF;
+}
+
+/* Exemplo de aplicação */
+
+body {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+header, footer {
+  background-color: var(--cor-primaria);
+  color: var(--cor-branco);
+  padding: 1rem 2rem;
+}
+
+button {
+  background-color: var(--cor-acento);
+  color: var(--cor-branco);
+  border-radius: 4px;
+  transition: 0.3s ease;
+}
+
+.card {
+  background-color: var(--cor-branco);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  border-left: 4px solid var(--cor-secundaria);
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+
+
+/* Box sizing */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Remove margens e paddings padrões */
+* {
+  margin: 0;
+  padding: 0;
+  scrollbar-color: #000 transparent;
+}
+
+
+/* Tipografia base */
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-color: #f9f9f9;
+  color: #222;
+}
+
+/* Evita que imagens quebrem o layout */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Remove decoração e estilos padrões de links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Remove listas padrão */
+ul, ol {
+  list-style: none;
+}
+
+/* Remove formatação padrão de botões e inputs */
+button, input, textarea, select {
+  font: inherit;
+  border: none;
+  outline: none;
+  background: none;
+  color: inherit;
+}
+
+/* Garantia de altura mínima na tela inteira */
+html, body, #root {
+  height: 100%;
+}
+
+/* Cursor pointer automático pra botões */
+button {
+  cursor: pointer;
+}
+
+/* Scroll suave */
+html {
+  scroll-behavior: smooth;
+}
+

@@ -1,0 +1,127 @@
+/*
+Nome das cores:
+--cor-primaria: #003366;    Azul Profundo 
+--cor-secundaria: #2A3F54; /* Azul Técnico 
+--cor-acento: #3B6AA0;     /* Azul Claro 
+--cor-sucesso: #87B37A;    /* Verde Industrial 
+--cor-alerta: #F75C03;     /* Laranja Alerta 
+--cor-fundo: #F2F2F2;      /* Cinza Neutro
+--cor-texto: #000000;      /* Preto 
+--cor-branco: #FFFFFF;
+}
+*/
+body{
+    height: 100%;
+    width: 100%;
+    background-color: gray;
+}
+.corpo{
+    margin: 0;
+    background-color: var(--cor-fundo);
+    display: flex;
+    flex-direction: column;
+    width:100%;
+    height: 100%;
+    overflow: hidden;
+
+}
+
+.cabecalho{
+    background: var(--cor-primaria);
+    /* background-color: var(--cor-secundaria);Ideias de DARK MODE */
+    color: #fff;
+    display: flex;
+    align-items: center;
+    height: fit-content;
+}
+
+
+.logo{
+    max-height: 60%;
+    width: auto;
+    margin-left: 20px;
+    margin-right: 10px;
+    margin-top: 0;
+}
+.main{
+    height: 100%;
+    background-color: #fff;
+    display: flex;
+}
+
+.sidebar{
+    background-color: var(--cor-acento);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    min-width: 15vw;
+}
+.versao{
+    text-align: center;
+    font-size: small;
+    position: absolute;
+    height: fit-content;
+    bottom: 10px;
+    width: 15vw;
+  }
+.perfil{
+    color: #fff;
+    width: 100%;
+    border-bottom: 1px solid var(--cor-primaria);
+}
+
+.naveg{
+    height: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+
+    
+}
+.naveg :global(a) {
+    text-decoration: none;
+    color: var(--cor-fundo);
+    font-weight:450;
+    padding: 0;
+    width: fit-content;
+  }
+.naveg :global(a):hover {
+    transition: .05s;
+    text-decoration: none;
+    color: #fff;
+    font-weight:500;
+  }
+  
+  .naveg :global(a.active) {
+    color: #fff;
+    font-weight: bold;
+  }
+
+.outlet{
+    background-color: #f7f7f7;
+    /* background-color: var(--cor-primaria); */
+    min-height: fit-content;
+    max-height:50vh ;
+    max-width: 85vw;
+}
+.outlet>h2{
+    background-color: var(--cor-secundaria);
+    /* background-color: #f7f7f7; */
+    color: #fff;
+    /* color: #000; */
+
+    text-align: center;
+    width: 85vw;
+}
+
+.overflow{
+    height: 80vh;
+    width: 100%;
+    overflow: auto;
+    scrollbar-color: #000 transparent;
+}
+.overflow>p{
+    text-align: center;
+    color: #0f0f0f;
+}

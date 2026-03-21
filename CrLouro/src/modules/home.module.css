@@ -1,0 +1,30 @@
+.note{
+    margin: 50px auto;
+    background-color: var(--cor-secundaria);
+    width: 50%;
+  
+    border: 3px solid var(--cor-secundaria);
+    border-radius: 5px;
+
+        color: white;
+        text-shadow: 
+          -1px -1px 1px rgba(0, 0, 0, .35),
+           1px -1px 1px rgba(0, 0, 0, .35),
+          -1px  1px 1px rgba(0, 0, 0, .35),
+           1px  1px 1px rgba(0, 0, 0, .35);
+      
+}
+.note h2{
+    color: #fff;
+    background-color: var(--cor-secundaria);
+    padding-left: 10px;
+
+}
+.note p{
+    background-color: var(--cor-alerta);
+    padding: 10px 20px;
+    color: #fff;
+}
+.red{
+    color: yellow;
+}

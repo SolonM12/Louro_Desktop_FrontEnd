@@ -1,0 +1,63 @@
+.inserir{
+    width: 80%;
+    height: fit-content;
+    margin: 10px auto;
+    display: flex;
+    flex-direction: column;
+    background-color: none; 
+}
+.Label{
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    width: 60%;
+    margin: auto;
+    background-color: var(--cor-primaria);
+    color: white;
+    height: 50px;
+    text-align: center;
+}
+label{
+    margin: 0;
+    width: 100%;
+    height: 10px;
+    background-color: none;
+    }
+
+.nome{
+    width: 275px;
+}
+.numero{
+    width: 121px;
+}
+.qtde{
+    width: 100px;
+}
+.entradas{
+    background-color: var(--cor-fundo);
+    display: flex;
+    flex-direction: row;
+    width:60% ;
+}
+
+.entradas input[type="number"]{
+    width: 120px;
+    height: 40px;
+    margin: 0;
+    border: 1px, solid , black;
+    padding-left: 5px;
+}
+
+.entradas input[type="text"]{
+     border: 1px, solid , black;
+    height: 40px;
+    margin: 0;
+}
+.entradas button{
+    max-width: fit-content;
+    height: 40px;
+    margin: 0;
+    background-color: var(--cor-alerta);
+    color: white;
+    padding: 0 34px;
+}

@@ -1,0 +1,9 @@
+.listas {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        height: 97%;
+        margin-top: 15px;
+        overflow-x: auto;
+        width: 100%;
+    }

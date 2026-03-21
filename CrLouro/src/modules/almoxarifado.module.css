@@ -1,0 +1,14 @@
+.navegar{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: auto;
+    width: 50%
+
+}
+.navegar>button{ 
+    height: 25px;
+    width: 80px;
+    /* line-height: 0; */
+    padding: 0;
+}

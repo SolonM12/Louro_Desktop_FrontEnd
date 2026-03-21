@@ -1,0 +1,30 @@
+.lista{
+    color: white;
+    background-color: var(--cor-secundaria);
+    display: flex;
+    flex-direction: column;
+    height: 95%;
+    width: 300px;
+    margin-top: 5px;
+    margin-left: 5px;
+    border-radius: 10px;
+    align-items: center;
+    flex-shrink: 0;
+    justify-content: space-around;
+        
+}
+.lista>h3{text-transform: capitalize;}
+.lista>button{
+    height: 40px;
+    width: 90%;
+}
+.lista>button:hover{
+    background-color:  #E67E22;
+}
+.cardcontainer{
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+    height: 70%;
+    width: 100%;
+}

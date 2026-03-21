@@ -1,0 +1,36 @@
+.filtro{
+    margin: auto;
+    /* background-color: aqua; */
+    height: 10%;
+    width: 75%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.pesquisa{
+    height: 65%;
+    display: flex;
+    align-items: center;
+}
+.pesquisa>*{
+    height: 100%;
+}
+.filtro input{
+background-color: var(--cor-secundaria);
+    color: #fff;
+    border-radius: 5px 0px 0px 5px;
+    padding-inline-start: 5px;
+}
+.pesquisa button{
+    padding: 0;
+    width: 40px;
+    background-color: var(--cor-primaria);
+    border-radius: 0px 5px 5px 0px;
+}
+.painel{
+    min-width: fit-content;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}

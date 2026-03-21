@@ -1,0 +1,33 @@
+.card{ 
+    display: flex;
+    flex-direction: row;
+    background-color: #E67E22;
+    color: #fff;
+    text-align:justify;
+    min-height: 40px;
+    width: 270px;
+    border-radius: 5px;
+    border: 2px solid var(--cor-primaria);
+    align-items: center;
+    margin: 2px auto;
+}
+.mostrar{
+    flex-grow: 1;
+    text-align: start;
+    height: 24px;
+    margin-left: 10px;
+    overflow: hidden;
+}
+.emoji{
+    /* background-color: red; */
+    width:25px;
+}
+.card>button{
+    /* background-color: blue; */
+    height: 100%;
+    min-width: 60px;
+}
+.card>button:hover{
+    background-color: var(--cor-primaria);
+    border-radius: 0px 2px 2px 0px;
+}
