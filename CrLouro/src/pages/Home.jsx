@@ -40,13 +40,13 @@ export const Home = () => {
     </section>
     <section className={style.note}>
         <h2>
-          Bom dia 
+          Bom dia || Muito foda
         </h2>
         <p>
           Testando em tempo real minha habilidade como programador 
         </p>
     </section>
-    muito interessante legal, divertido
+    Muito interessante legal, divertido.
 </>
   )
 }
